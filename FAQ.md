@@ -2,7 +2,7 @@
 
 ### FAQ
 
-#### Install fails on Ubuntu/Debian.
+#### Installation fails on Ubuntu/Debian.
 
 You may see an error like the following:
 
